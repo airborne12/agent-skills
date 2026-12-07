@@ -9,6 +9,7 @@ A collection of skills for Claude Code and Codex, covering development tools and
 | [asd-ste100-explain](./asd-ste100-explain/) | Explain PRs, bugs, and code behavior with source evidence and ASD-STE100-inspired Chinese or English; includes a worked example and a local wording checker |
 | [jira](./jira/) | Interact with Jira Server via REST API v2 - view, search, comment, create, transition issues, and post templated bug-fix replies |
 | [jira-watch](./jira-watch/) | Watch your Jira queue, verify AI triage comments, trace fix PRs across doris/internal branches and release tags, controlled write-back, Feishu digest |
+| [doris-jira-triage](./doris-jira-triage/) | Classify Apache Doris Jira issues across severity, trigger likelihood, blast radius, and recoverability, apply database guardrails, and recommend fix & branch/backport strategies |
 | [teamcity](./teamcity/) | Query TeamCity CI/CD pipelines - build status, failure diagnosis, test results, log retrieval, PR pipeline triage rules |
 | [pr-watch](./pr-watch/) | Watch a PR: classify CI failures, independently verify review comments, controlled reply/resolve/repair modes |
 | [pick-pr](./pick-pr/) | Cherry-pick / backport a PR or commit to another branch or repo, including semantic ports after refactors |

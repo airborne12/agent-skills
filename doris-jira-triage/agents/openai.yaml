@@ -1,0 +1,4 @@
+interface:
+  display_name: "Doris Jira Triage"
+  short_description: "Classify Doris Jira bugs and recommend fix strategies"
+  default_prompt: "Use $doris-jira-triage to classify this Apache Doris Jira issue across severity, likelihood, blast radius, and recoverability, apply database guardrails, and output a concrete fix and branch/backport recommendation."
